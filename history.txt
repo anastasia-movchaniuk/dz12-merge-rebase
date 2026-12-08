@@ -1,0 +1,16 @@
+  561  git clone git@github.com:anastasia-movchaniuk/dz12-merge-rebase.git
+  562  cd dz12-merge-rebase/
+  563  git branch -c main feature
+  564  git branch
+  565  git checkout feature
+  566  git status
+  567  git add README.md
+  568  git add .gitignore 
+  569  ls -la
+  570  git status
+  571  git commit -m "Test3"
+  572  git push origin feature
+  573  git commit --amend -m "Test3 Amend"
+  574  git checkout main
+  575  git merge feature
+  576  history | tail -n 25 > history.txt
